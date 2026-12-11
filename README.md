@@ -1,12 +1,20 @@
 # 改编 Skill：母版改编与资产
 
-发布版本：`v2026.12.09.1` · 2026-12-09 · 公开规则版。
+发布版本：`v2026.12.11.1` · 2026-12-11 · 公开规则版。
 
 按原剧实际集数、分集边界和自然时长改编，衔接正式剧本、影调总纲及步骤5—7的角色、场景、道具资产。
 
 入口：[SKILL.md](SKILL.md)。完整同步步骤和可转发指令见[HANDOFF.md](HANDOFF.md)。
 
 ## 本次更新
+
+- 同一伤态在两个或以上场次可见时，默认派生一张伤态图。单场特写、关键证据或分段制作反复清晰入镜也按需列图。
+- 从已确认的定妆图派生，锁定角色自身左右、位置、相对大小、形状、方向和程度。同一阶段共用一张参考。
+- 按剧中时间及剧情触发切换。场次表记录首次出现、沿用、遮挡、切换及实际引用版本。
+
+[人物伤态资产与连续性](references/人物伤态资产与连续性.md)
+
+## 正脸颊颌与肤质
 
 - 每套人物造型都复核清晰正脸的双侧下颊。按角色原有骨相写明两侧收束，局部修整后再次检查。
 - 换装、改发型和局部返修从合格定妆板开始，明确保护两张面部近景。肤质保持真实、细滑水润、匀净通透。
@@ -32,7 +40,7 @@
 
 ## 下载和核验
 
-从[本次 Release](https://github.com/yangyang169169169-source/short-drama-adaptation-pipeline/releases/tag/v2026.12.09.1)下载 `short-drama-adaptation-pipeline-v2026.12.09.1.zip` 及其 `.sha256`。先核对 ZIP，再核对解压后的 `SOURCE_SHA256.json` 和 `FILES.sha256`。
+从[本次 Release](https://github.com/yangyang169169169-source/short-drama-adaptation-pipeline/releases/tag/v2026.12.11.1)下载 `short-drama-adaptation-pipeline-v2026.12.11.1.zip` 及其 `.sha256`。先核对 ZIP，再核对解压后的 `SOURCE_SHA256.json` 和 `FILES.sha256`。
 
 安装前备份旧版及接收者的定制配置，核对实际加载入口。默认新项目放 `.agents/skills/short-drama-adaptation-pipeline/`；已有权威维护目录或符号链接时沿用原入口。不要覆盖账号、其他 Skill、AGENTS.md 或项目。
 
